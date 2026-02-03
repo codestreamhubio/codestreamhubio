@@ -1,4 +1,4 @@
-## [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&width=650&lines=Hi+%F0%9F%91%8B%2C+I%27m+Kevin+Lee;Senior+Full-Stack+%26+Web3+Engineer)](https://git.io/typing-svg)
+## [![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&width=650&lines=Hi+%F0%9F%91%8B%2C+I%27m+Kevin+Lee;Senior+Software+Engineer)](https://git.io/typing-svg)
 
 Hello! I’m a **Senior Software Engineer** focused on building impactful products and scalable software solutions. I have extensive experience across the full software development lifecycle, including system design, architecture, implementation, deployment, and long-term maintenance.
 
